@@ -1,0 +1,7 @@
+[tools]
+poetry = "latest"
+python = "3.12"
+
+[env]
+PROJECT_NAME = "{{ config_root | basename }}"
+_.python.venv = { path = ".venv", create = true }
